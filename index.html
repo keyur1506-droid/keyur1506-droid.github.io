@@ -1,1 +1,347 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Keyur Joshi | Cybersecurity Portfolio</title>
+
+    <meta name="description" content="Personal portfolio of Keyur Joshi, showcasing interests in cybersecurity, networking and technology.">
+
+    <style>
+        /* General styling */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0b1120;
+            color: #e2e8f0;
+            line-height: 1.7;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        /* Navigation */
+        header {
+            background: #111827;
+            padding: 18px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid #263449;
+        }
+
+        .logo {
+            font-size: 22px;
+            font-weight: bold;
+            color: #38bdf8;
+        }
+
+        nav {
+            display: flex;
+            gap: 25px;
+        }
+
+        nav a {
+            color: #cbd5e1;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        /* Main introduction */
+        .hero {
+            min-height: 75vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 80px 20px;
+            background: linear-gradient(135deg, #0b1120, #172554);
+        }
+
+        .hero h1 {
+            font-size: clamp(38px, 7vw, 64px);
+            margin-bottom: 15px;
+        }
+
+        .hero h1 span {
+            color: #38bdf8;
+        }
+
+        .hero p {
+            color: #94a3b8;
+            max-width: 650px;
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        .button {
+            display: inline-block;
+            background: #0284c7;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 6px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .button:hover {
+            background: #0369a1;
+            transform: translateY(-2px);
+        }
+
+        /* General sections */
+        section {
+            padding: 80px 10%;
+        }
+
+        .section-title {
+            font-size: 32px;
+            color: #38bdf8;
+            margin-bottom: 25px;
+            text-align: center;
+        }
+
+        .section-text {
+            max-width: 800px;
+            margin: auto;
+            text-align: center;
+            color: #cbd5e1;
+        }
+
+        /* Cards */
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 22px;
+            margin-top: 35px;
+        }
+
+        .card {
+            background: #172033;
+            padding: 28px;
+            border: 1px solid #293750;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: #38bdf8;
+        }
+
+        .card h3 {
+            color: #38bdf8;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: #94a3b8;
+            font-size: 15px;
+        }
+
+        /* Projects */
+        .project-link {
+            color: #38bdf8;
+            display: inline-block;
+            margin-top: 15px;
+        }
+
+        /* Contact */
+        #contact {
+            background: #111827;
+            text-align: center;
+        }
+
+        #contact p {
+            color: #94a3b8;
+            margin-bottom: 25px;
+        }
+
+        /* Footer */
+        footer {
+            background: #080d18;
+            text-align: center;
+            padding: 25px;
+            color: #64748b;
+            font-size: 14px;
+        }
+
+        /* Mobile navigation */
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            nav {
+                gap: 14px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            nav a {
+                font-size: 12px;
+            }
+
+            section {
+                padding: 60px 7%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation bar -->
+    <header>
+        <div class="logo">KJ.</div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#interests">Interests</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Home section -->
+    <section class="hero" id="home">
+        <h1>Hello, I'm <span>Keyur Joshi</span></h1>
+
+        <p>
+            Cybersecurity student with an interest in networking,
+            information security and technology.
+            Welcome to my personal portfolio.
+        </p>
+
+        <a href="#about" class="button">Discover More</a>
+    </section>
+
+    <!-- About section -->
+    <section id="about">
+        <h2 class="section-title">About Me</h2>
+
+        <p class="section-text">
+            I'm a student interested in understanding how technology
+            works and how digital systems can be protected.
+            Through my studies, I'm developing knowledge of computer
+            networks, programming, Linux and cybersecurity.
+            My goal is to continuously improve my technical skills
+            and explore new areas of information technology.
+        </p>
+    </section>
+
+    <!-- Interests section -->
+    <section id="interests">
+        <h2 class="section-title">Areas of Interest</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Cybersecurity</h3>
+                <p>
+                    Learning about information security,
+                    vulnerabilities, threats and methods
+                    of protecting digital systems.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Networking</h3>
+                <p>
+                    Exploring IP addressing, routing,
+                    switching, DNS and network infrastructure.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Programming</h3>
+                <p>
+                    Developing programming skills and
+                    understanding how software is designed
+                    and implemented.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Projects section -->
+    <section id="projects">
+        <h2 class="section-title">Projects & Learning</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Networking Labs</h3>
+                <p>
+                    Practical exercises involving network
+                    configuration, IPv4, IPv6, subnetting
+                    and Cisco networking equipment.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Programming Projects</h3>
+                <p>
+                    Developing programming experience through
+                    C language exercises, problem solving
+                    and software development.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Cybersecurity Studies</h3>
+                <p>
+                    Exploring security concepts, Linux,
+                    system administration and digital
+                    protection techniques.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact section -->
+    <section id="contact">
+        <h2 class="section-title">Get In Touch</h2>
+
+        <p>
+            Interested in technology, cybersecurity
+            or collaborating on projects?
+        </p>
+
+        <a href="https://github.com/keyur1506-droid"
+           class="button" target="_blank"
+           rel="noopener noreferrer">
+            Visit My GitHub
+        </a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Keyur Joshi. All rights reserved.</p>
+        <p>Built with HTML and CSS | Hosted on GitHub Pages</p>
+    </footer>
+
+</body>
+</html>
+
